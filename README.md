@@ -57,10 +57,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 | 0 | 0 | ON |
+| 2 | 0 | 1 | OFF |
+| 3 | 1 | 0 | OFF |
+| 4 | 1 | 1 | ON |
 
 ## B. CROSS CONNECTION
 
@@ -76,10 +76,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 | 0 | 0 | OFF |
+| 2 | 0 | 1 | ON |
+| 3 | 1 | 0 | ON |
+| 4 | 1 | 1 | OFF |
 
 ## SIMULATION USING PROTEUS
 
@@ -87,13 +87,14 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 
 ### A. Direct connection – simulation
 
-*[ Paste the Proteus direct connection simulation screenshot here ]*
+<img width="1035" height="650" alt="EX 3-direct cnction sim" src="https://github.com/user-attachments/assets/24c56d68-6524-4304-b989-76c700ed2e33" />
+
 
 **Figure 3:** Proteus simulation – direct connection
 
 ### B. Cross connection – simulation
 
-*[ Paste the Proteus cross connection simulation screenshot here ]*
+<img width="1040" height="592" alt="EX 3-cross cnction sim" src="https://github.com/user-attachments/assets/19f2b21d-dcd7-49f9-bbbc-e4a2822691e3" />
 
 **Figure 4:** Proteus simulation – cross connection
 
