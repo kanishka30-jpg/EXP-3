@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Kanishka M| **Reg. No.:** | 26006227 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 05-12-2026 | **Batch / Section:** | 26ODJ102 |
 
 ---
 
