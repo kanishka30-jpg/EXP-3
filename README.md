@@ -2,7 +2,7 @@
 
 | **Name:** | Kanishka M| **Reg. No.:** | 26006227 |
 |---|---|---|---|
-| **Date:** | 07-10-2026 | **Batch / Section:** | 26ODJ102 |
+| **Date:** | 17-10-2026 | **Batch / Section:** | 26ODJ102 |
 
 ---
 
